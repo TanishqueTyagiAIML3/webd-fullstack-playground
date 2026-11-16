@@ -1,5 +1,5 @@
 // class num{
-//     public
+//   public
 //     name=""
 //     constructor(val){
 //         this.name+=val

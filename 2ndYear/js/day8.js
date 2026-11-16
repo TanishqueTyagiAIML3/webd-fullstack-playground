@@ -1,4 +1,4 @@
-// const Tanishque=require("events")// requuire()->fetch events->module 
+//const Tanishque=require("events")// requuire()->fetch events->module 
 // let obj=new Tanishque()
 // obj.on('greet',(name )=>{
 //     console.log("Hello bhai", name)
